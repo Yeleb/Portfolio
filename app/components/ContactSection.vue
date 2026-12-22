@@ -1,0 +1,7 @@
+<template>
+  <section id="contact" class="min-h-screen py-20 border border-purple-500/30">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold">Contact</h2>
+    </div>
+  </section>
+</template>
