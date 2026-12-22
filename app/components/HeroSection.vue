@@ -7,9 +7,8 @@
       <h1 class="text-5xl md:text-7xl font-bold mb-4">Caleb Zeringue</h1>
       <h2 class="text-2xl md:text-3xl text-zinc-400 mb-6">Software Engineer</h2>
       <p class="max-w-xl text-lg text-zinc-300">
-        Recent LSU Computer Science graduate in Baton Rouge. I've built
-        full-stack web apps with Next.js, Flask and Supabase, and I'm now
-        building with Vue, Nuxt and Tailwind
+        Recent LSU Computer Science graduate in Baton Rouge. I enjoy building all kinds of projects from
+        full-stack web apps to a compiler, and I'm always looking for the next thing to learn.
       </p>
       <div class="flex flex-wrap gap-4 mt-8">
         <a

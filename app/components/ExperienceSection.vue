@@ -6,8 +6,8 @@ const jobs = [
     location: 'Baton Rouge, LA',
     dates: 'Aug 2022 – Present',
     points: [
-      'Promoted from busser to dishwasher to oyster cook based on performance and reliability, often covering all three roles in one shift.',
-      'Work with front- and back-of-house teams to keep service smooth during busy rushes.',
+      'Started as a Busser and later offered Dishwasher then Oyster Cook positions. At one point working all three positions different parts of week.',
+      'Now im just Oyster Cook but will cover other roles if needed.',
     ],
   },
   {
@@ -26,7 +26,7 @@ const jobs = [
     location: 'Prairieville, LA',
     dates: 'Mar 2021 – Dec 2021',
     points: [
-      'Provided friendly, efficient customer service and was trusted to cover stocking and front counter.',
+      'Provided friendly, efficient customer service and was trusted to cover stocking and front counter roles.',
     ],
   },
 ]

@@ -1,7 +1,7 @@
 <script setup>
 const skillGroups = [
   {
-    title: "frontend",
+    title: "Frontend",
     skills: [{ name: 'HTML', icon: 'skill-icons:html' },
       { name: 'CSS', icon: 'skill-icons:css' },
       { name: 'JavaScript', icon: 'skill-icons:javascript' },

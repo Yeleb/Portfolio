@@ -3,14 +3,14 @@ const projects = [
   {
     title: "Vigiloo",
     description:
-      "Capstone project: a Duolingo-style platform that teaches non-technical users to spot and avoid scams, with lessons, quizzes and AI scammer simulations.",
+      "Capstone project: Duolingo-style platform that teaches non-technical users to identify and avoid scams, with lessons, quizzes and AI scammer simulations.",
     tech: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS"],
     github: "https://github.com/sngu114/Vigiloo",
   },
   {
     title: "BrainScan AI",
     description:
-      "Team web app that classifies brain tumors from MRI scans with a custom CNN, showing heatmaps of the regions behind each prediction.",
+      "Team web app that classifies brain tumors from MRI scans using a custom Convolutional Neural Network, showing heatmaps of the regions behind each prediction.",
     tech: ["Python", "PyTorch", "FastAPI", "Next.js"],
     github: "https://github.com/christixian/BrainScanAI_4444",
   },

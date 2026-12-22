@@ -5,7 +5,7 @@ const courses = [
     'Software Systems Development',
     'Software Quality & Testing',
     'Artificial Intelligence',
-    'Cyber Security & Cyber Defense',
+    'Cybersecurity & Cyber Defense',
     'Advanced Data Structures & Algorithms',
 
 ]
@@ -20,19 +20,18 @@ const courses = [
       <div class="grid gap-10 lg:grid-cols-5">
         <div class="lg:col-span-3 space-y-4 text-lg text-zinc-300">
           <p>
-            I'm a software engineer from Baton Rouge and a recent LSU graduate with a
-            B.S. in Computer Science, concentrating in Software Engineering. In school
-            I built everything from full-stack web apps to a compiler, and I found I
-            enjoy building things people actually see and use.
+            I studied Computer Science at LSU with a concentration in Software Engineering.
+            Throughout college I've worked with many different teams on all kinds of projects which taught me 
+            how to collaborate, communicate, and build on other people's code. Doing solo projects has also taught me 
+            the importance of figuring things out on my own and seeing project through from start to finish. 
           </p>
           <p>
-            Outside of code, I've spent the last few years at French Market Bistro,
-            working my way up from busser to oyster cook. It taught me to stay calm
-            during busy rushes, juggle multiple tasks, and work as part of a team.
+            I currently work as an Oyster Cook at French Market Bistro in Baton Rouge, where I've been working for the past
+            few years, starting as a busser. Outside of work, I enjoy activities like playing soccer with friends, 
+            cooking, and woodworking with my dad. 
           </p>
           <p>
-            Right now I'm focused on web development: learning Vue, Nuxt and Tailwind
-            CSS, and building this site along the way.
+            Currently I'm looking for a team where I can keep learning, take on real projects, and grow as an engineer.
           </p>
         </div>
 

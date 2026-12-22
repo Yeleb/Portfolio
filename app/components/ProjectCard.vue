@@ -17,6 +17,6 @@ defineProps({
     <li v-for="tech in project.tech" :key="tech" class="text-xs px-3 py-1 rounded-full bg-purple-500/10 text-purple-300">{{ tech }}</li>
   </ul>
   <a :href="project.github" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm text-zinc-300 hover:text-purple-400 transition-colors">
-    <Icon name="simple-icons:github" />View on Github</a>
+    <Icon name="simple-icons:github" />View on GitHub</a>
   </article>
 </template>
